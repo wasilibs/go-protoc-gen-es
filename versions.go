@@ -1,4 +1,4 @@
 package protocgenes
 
 // renovate: github.com/bufbuild/buf
-const verBuf = "v1.75.0"
+const verBuf = "v1.76.0"
